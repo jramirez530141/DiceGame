@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAM Dice Game</title>
+  <link rel="stylesheet" href="dice.css">
+</head>
+<body>
+  <div class="game">
+    <h1>Two Player Dice Game</h1>
+    <div class="players">
+      <div class="player" id="p1">
+        <h2>Player 1</h2>
+        <p>Score: <span id="score1">0</span></p>
+        <p>Dice: <span id="dice1">-</span></p>
+      </div>
+      <div class="player" id="p2">
+        <h2>Player 2</h2>
+        <p>Score: <span id="score2">0</span></p>
+        <p>Dice: <span id="dice2">-</span></p>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="rollBtn">Roll Dice</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+    <h2 id="message">Player 1's turn</h2>
+  </div>
+
+  <script src="dice.js"></script>
+</body>
+</html>
